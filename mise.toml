@@ -1,5 +1,5 @@
 [tools]
-node = "26.14.0"
+node = "26.15.0"
 
 [settings]
 # Wait 3 days before installing a newly released version, matching pnpm's
