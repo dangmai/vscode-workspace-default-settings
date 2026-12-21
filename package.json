@@ -58,7 +58,7 @@
     "@biomejs/biome": "2.6.11",
     "@types/node": "26.6.12",
     "@types/vscode": "1.63.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "jsonc-parser": "3.3.1"
